@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Lopez ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 40px 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    color: white;
+}
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+    max-width: 500px;
+    animation: fadeIn 2s ease-in-out;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Lopez ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+    max-width: 500px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+img {
+    width: 100%;
+    border-radius: 15px;
+    margin: 15px 0;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+
+button {
+    margin-top: 12px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background-color: white;
+    color: #ff4e88;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #ffe6ef;
+    transform: scale(1.05);
+}
+
+.hidden-message {
+    margin-top: 15px;
+    display: none;
+    font-size: 1.1rem;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+#dangerLine {
+    display: none;
+    margin-top: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Floating hearts */
+.heart {
+    position: absolute;
+    font-size: 20px;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(100vh); opacity: 1; }
+    100% { transform: translateY(-10vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Happy Valentine's Day, Lopez ❤️</h1>
+
+    <p>
+        Even though miles separate us,  
+        my heart is always right next to yours.
+    </p>
+
+    <!-- Your Favorite Picture -->
+    <img src="photo.jpg" alt="Our Favorite Memory">
+
+    <p>
+        This is one of my favorite memories with you.  
+        I can't wait to make a million more.
+    </p>
+
+    <button onclick="playMusic()">Play My feelings 🎵</button>
+
+    <p id="dangerLine">
+        I'm dangerously in love with you, Lopez. ❤️
+    </p>
+
+    <div id="musicContainer" style="display:none; margin-top:15px;">
+        <iframe width="100%" height="200"
+            src=""
+            id="youtubePlayer"
+            title="You are - Charlie Wilson"
+            frameborder="0"
+            allow="autoplay; encrypted-media"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <button onclick="showMessage()">Click if you love me too 💕</button>
+
+    <div class="hidden-message" id="loveMessage">
+        Lopez, I love you more than words, more than distance,
+        more than anything. You are my forever. ❤️
+	Words cannot describe how much I love you,
+	how much I care for you,
+	how much I've prayed for you,
+	how grateful I am to God for carefully crafting you,
+	how thankful I am that he sent me angel.
+	The day you became mine is the happiest day of my life.
+	My heart beats for you and you only❤️❤️❤️❤️❤️❤️❤️
+	I'll always be yours and yours 
+	No amount of roses is enough to capture your beauty,
+	Both your heart and smile are enough to heal my soul.
+	I don't know what this journey has for us,
+	But I do know that I want and need to walk it with you.
+	I love you so much❤️❤️❤️❤️❤️❤️❤️
+	Happy Valentines day, my lolopop❤️
+    </div>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("loveMessage").style.display = "block";
+}
+
+function playMusic() {
+    document.getElementById("dangerLine").style.display = "block";
+    document.getElementById("musicContainer").style.display = "block";
+
+    // Load YouTube video with autoplay when button is clicked
+    document.getElementById("youtubePlayer").src =
+        "https://www.youtube.com/embed/WOF75r0Im2k?autoplay=1";
+
+}
+
+// Floating hearts
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = Math.random() * 20 + 15 + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+}, 500);
+</script>
+
+</body>
+</html>
+
